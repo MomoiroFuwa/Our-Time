@@ -1,0 +1,5 @@
+image bg forest 2 night = "images/bg/Visual Novel Backgrounds (Premium Pack 2)/forest s2 night.png"
+image bg bedroom 1 day = "images/bg/Visual Novel Backgrounds (Premium Pack 2)/hotel room b day.png"
+image bg bedroom 1 evening = "images/bg/Visual Novel Backgrounds (Premium Pack 2)/hotel room b evening.png"
+image bg bedroom 1 night = "images/bg/Visual Novel Backgrounds (Premium Pack 2)/hotel room b night.png"
+image bg bedroom 1 nightlight = "images/bg/Visual Novel Backgrounds (Premium Pack 2)/hotel room b nightlights.png"
